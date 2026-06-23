@@ -1,0 +1,37 @@
+.nav-simple {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+}
+
+.nav-simple a {
+  color: #4a90d9;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-simple a:hover {
+  text-decoration: underline;
+}
+
+.task-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.task-nav a {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #4a90d9;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 500;
+  width: fit-content;
+}
+
+.task-nav a:hover {
+  background-color: #357abd;
+}
